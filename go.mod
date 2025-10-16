@@ -1,3 +1,3 @@
-module github.com/h-agharezaei/goroutin-01
+module github.com/h-agharezaei/go-goroutin-01
 
 go 1.25.2
